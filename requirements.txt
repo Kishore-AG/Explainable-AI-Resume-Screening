@@ -1,0 +1,10 @@
+pdfplumber
+pandas
+numpy
+scikit-learn
+regex
+shap
+matplotlib
+ipython
+flask
+transformers

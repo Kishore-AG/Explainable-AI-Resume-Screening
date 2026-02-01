@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data
+uploads/
+*.pdf
+
+# Models
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
